@@ -52,9 +52,23 @@ public class SubmarineTest {
     }
 
     @Test
-    public void up_decreasesDepthByThreeUnits() {
+    public void up_givenThreeUnits_decreasesDepthByThreeUnits() {
         Submarine submarine = new Submarine();
         submarine.up(3);
         assertEquals(-3, submarine.getDepth());
+    }
+
+    @Test
+    public void up_givenNegativeUnits_increasesDepth() {
+        Submarine submarine = new Submarine();
+        submarine.up(-1);
+        assertEquals(1, submarine.getDepth());
+    }
+    
+    @Test
+    public void up_givenNoUnits_doesNotChangeDepth() {
+        Submarine submarine = new Submarine();
+        submarine.up(0);
+        assertEquals(0, submarine.getDepth());
     }
 }
