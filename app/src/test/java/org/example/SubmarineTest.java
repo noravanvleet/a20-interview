@@ -3,6 +3,9 @@ package org.example;
 import org.junit.Test;
 import static org.junit.Assert.*;
 
+import java.io.IOException;
+import java.nio.file.NoSuchFileException;
+
 public class SubmarineTest {
     @Test
     public void getDepth_equalsZero() {
@@ -99,5 +102,12 @@ public class SubmarineTest {
         IllegalArgumentException exception = assertThrows(IllegalArgumentException.class, 
             () -> submarine.controlPanel(""));
         assertEquals("No file path provided", exception.getMessage());
+    }
+
+    @Test
+    public void controlPanel_givenWrongFilePath_throwFileNotFoundException() {
+        Submarine submarine = new Submarine();
+        assertThrows(IOException.class, 
+            () -> submarine.controlPanel("../resources/noFileHere.txt"));
     }
 }

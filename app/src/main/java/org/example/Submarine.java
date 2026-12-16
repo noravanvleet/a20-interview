@@ -1,5 +1,11 @@
 package org.example;
 
+import java.io.File;
+import java.io.IOException;
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.util.List;
+
 public class Submarine {
     private int horizontalPosition = 0;
     private int depth = 0;
@@ -23,7 +29,11 @@ public class Submarine {
         depth += units;
     }
 
-    public void controlPanel(String instructionsFilePath) throws IllegalArgumentException {
-        throw new IllegalArgumentException("No file path provided");
+    public void controlPanel(String instructionsFilePath) throws IllegalArgumentException, IOException {
+        if (instructionsFilePath.isEmpty())
+            throw new IllegalArgumentException("No file path provided");
+
+        List<String> instructions = Files.readAllLines(Path.of(instructionsFilePath));
+        
     }
 }
