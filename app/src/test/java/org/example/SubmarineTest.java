@@ -92,4 +92,11 @@ public class SubmarineTest {
         submarine.down(-1);
         assertEquals(-1, submarine.getDepth());
     }
+
+    @Test
+    public void controlPanel_givenACourseWithNoInstructions_doesNotChangeSubmarineDepth() {
+        Submarine submarine = new Submarine();
+        submarine.controlPanel();
+        assertEquals(0, submarine.getDepth());
+    }
 }
