@@ -4,7 +4,6 @@ import org.junit.Test;
 import static org.junit.Assert.*;
 
 import java.io.IOException;
-import java.nio.file.NoSuchFileException;
 
 public class SubmarineTest {
     @Test
@@ -109,5 +108,12 @@ public class SubmarineTest {
         assertThrows(IOException.class, 
             () -> submarine.controlPanel("../resources/noFileHere.txt"));
     }
+    
+    @Test
+    public void controlPanel_givenAnEmptyFile_returnsNoInstructionsProvidedMesssge() throws IOException {
+        Submarine submarine = new Submarine();
 
+        assertEquals("No instructions provided", 
+        submarine.controlPanel("src/test/resources/testInstructions.txt"));
+    }
 }

@@ -29,7 +29,9 @@ public class Submarine {
         depth += units;
     }
 
-    public void controlPanel(String instructionsFilePath) throws IOException {
-      List<String> instructions = Files.readAllLines(Path.of(instructionsFilePath));
+    public String controlPanel(String instructionsFilePath) throws IOException {
+        Path path = Path.of(instructionsFilePath);
+        List<String> instructions = Files.readAllLines(path);
+        return "No instructions provided";
     }
 }
