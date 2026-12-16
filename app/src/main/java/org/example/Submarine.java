@@ -11,7 +11,7 @@ public class Submarine {
         return horizontalPosition;
     }
 
-    public void forward() {
-        horizontalPosition++;
+    public void forward(int units) {
+        horizontalPosition += units;
     }
 }

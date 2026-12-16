@@ -19,7 +19,14 @@ public class SubmarineTest {
     @Test
     public void forward_increasesHorizontalPositionByOne() {
         Submarine submarine = new Submarine();
-        submarine.forward();
+        submarine.forward(1);
         assertEquals(1, submarine.getHorizontalPosition());
+    }
+
+    @Test
+    public void forward_increasesHorizontalPositionByTwo() {
+        Submarine submarine = new Submarine();
+        submarine.forward(2);
+        assertEquals(2, submarine.getHorizontalPosition());
     }
 }
