@@ -9,4 +9,10 @@ public class SubmarineTest {
         Submarine submarine = new Submarine();
         assertEquals(0, submarine.getDepth());
     }
+
+    @Test
+    public void horizontalPositionEqualsZero() {
+        Submarine submarine = new Submarine();
+        assertEquals(0, submarine.getHorizontalPosition());
+    }
 }
