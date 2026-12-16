@@ -19,7 +19,7 @@ public class Submarine {
         depth -= units;
     }
 
-     public void down() {
-        return;
+     public void down(int units) {
+        depth += units;
     }
 }
