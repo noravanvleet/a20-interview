@@ -29,11 +29,7 @@ public class Submarine {
         depth += units;
     }
 
-    public void controlPanel(String instructionsFilePath) throws IllegalArgumentException, IOException {
-        if (instructionsFilePath.isEmpty())
-            throw new IllegalArgumentException("No file path provided");
-
-        List<String> instructions = Files.readAllLines(Path.of(instructionsFilePath));
-        
+    public void controlPanel(String instructionsFilePath) throws IOException {
+      List<String> instructions = Files.readAllLines(Path.of(instructionsFilePath));
     }
 }

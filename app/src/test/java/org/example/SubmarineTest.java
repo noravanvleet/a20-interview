@@ -97,17 +97,17 @@ public class SubmarineTest {
     }
 
     @Test
-    public void controlPanel_givenNoTextFilePath_throwsIllegalArgumentsException() {
+    public void controlPanel_givenNoTextFilePath_throwsIOException() {
         Submarine submarine = new Submarine();
-        IllegalArgumentException exception = assertThrows(IllegalArgumentException.class, 
+        assertThrows(IOException.class, 
             () -> submarine.controlPanel(""));
-        assertEquals("No file path provided", exception.getMessage());
     }
 
     @Test
-    public void controlPanel_givenWrongFilePath_throwFileNotFoundException() {
+    public void controlPanel_givenWrongFilePath_throwsIOException() {
         Submarine submarine = new Submarine();
         assertThrows(IOException.class, 
             () -> submarine.controlPanel("../resources/noFileHere.txt"));
     }
+
 }
