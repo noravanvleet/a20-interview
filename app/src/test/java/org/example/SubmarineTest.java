@@ -114,6 +114,14 @@ public class SubmarineTest {
         Submarine submarine = new Submarine();
 
         assertEquals("No instructions provided", 
+        submarine.controlPanel("src/test/resources/testEmptyInstructions.txt"));
+    }
+    
+    @Test
+    public void controlPanel_givenFileWithOneInstruction_returnsSucessMessage() throws IOException {
+        Submarine submarine = new Submarine();
+
+        assertEquals("Ahoy Captain", 
         submarine.controlPanel("src/test/resources/testInstructions.txt"));
     }
 }

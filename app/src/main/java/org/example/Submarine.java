@@ -1,6 +1,5 @@
 package org.example;
 
-import java.io.File;
 import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
@@ -32,6 +31,8 @@ public class Submarine {
     public String controlPanel(String instructionsFilePath) throws IOException {
         Path path = Path.of(instructionsFilePath);
         List<String> instructions = Files.readAllLines(path);
-        return "No instructions provided";
+        if (instructions.isEmpty())
+            return "No instructions provided";
+        return "Ahoy Captain";
     }
 }
