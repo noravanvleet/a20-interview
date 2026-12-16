@@ -15,7 +15,7 @@ public class Submarine {
     public void forward(int units) {
         horizontalPosition += units;
     }
-    public void up() {
-        depth--;
+    public void up(int units) {
+        depth -= units;
     }
 }
