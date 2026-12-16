@@ -23,7 +23,7 @@ public class Submarine {
         depth += units;
     }
 
-    public void controlPanel() {
-        return;
+    public void controlPanel(String instructionsFilePath) throws IllegalArgumentException {
+        throw new IllegalArgumentException("No file path provided");
     }
 }

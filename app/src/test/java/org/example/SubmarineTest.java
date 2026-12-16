@@ -94,9 +94,10 @@ public class SubmarineTest {
     }
 
     @Test
-    public void controlPanel_givenACourseWithNoInstructions_doesNotChangeSubmarineDepth() {
+    public void controlPanel_givenNoTextFilePath_throwsIllegalArgumentsException() {
         Submarine submarine = new Submarine();
-        submarine.controlPanel();
-        assertEquals(0, submarine.getDepth());
+        IllegalArgumentException exception = assertThrows(IllegalArgumentException.class, 
+            () -> submarine.controlPanel(""));
+        assertEquals("No file path provided", exception.getMessage());
     }
 }
