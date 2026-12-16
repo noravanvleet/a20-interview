@@ -1,11 +1,17 @@
 package org.example;
 
 public class Submarine {
+    private int horizontalPosition = 0;
+
     public int getDepth() {
         return 0;
     }
 
     public int getHorizontalPosition() {
-        return 0;
+        return horizontalPosition;
+    }
+
+    public void forward() {
+        horizontalPosition++;
     }
 }
