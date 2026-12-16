@@ -29,4 +29,25 @@ public class SubmarineTest {
         submarine.forward(2);
         assertEquals(2, submarine.getHorizontalPosition());
     }
+    
+    @Test
+    public void forward_whenNoUnitsProvided_doesNotChangeHorizontalPosition() {
+        Submarine submarine = new Submarine();
+        submarine.forward(0);
+        assertEquals(0, submarine.getHorizontalPosition());
+    }
+
+    @Test
+    public void forward_decreasesHorizontalPosition() {
+        Submarine submarine = new Submarine();
+        submarine.forward(-1);
+        assertEquals(-1, submarine.getHorizontalPosition());
+    }
+
+    @Test
+    public void up_decreasesDepthByOneUnit() {
+        Submarine submarine = new Submarine();
+        submarine.up();
+        assertEquals(-1, submarine.getDepth());
+    }
 }
