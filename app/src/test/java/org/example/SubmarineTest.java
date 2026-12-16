@@ -124,4 +124,11 @@ public class SubmarineTest {
         assertEquals("Ahoy Captain", 
         submarine.controlPanel("src/test/resources/testInstructions.txt"));
     }
+    
+    @Test
+    public void controlPanel_givenFileWithForwardInstruction_increasesHorizontalPositionOneUnit() throws IOException {
+        Submarine submarine = new Submarine();
+        submarine.controlPanel("src/test/resources/testInstructions.txt");
+        assertEquals(1, submarine.getHorizontalPosition());
+    }
 }

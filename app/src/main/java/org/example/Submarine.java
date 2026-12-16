@@ -33,6 +33,7 @@ public class Submarine {
         List<String> instructions = Files.readAllLines(path);
         if (instructions.isEmpty())
             return "No instructions provided";
+        forward(1);
         return "Ahoy Captain";
     }
 }
