@@ -1,0 +1,7 @@
+package org.example;
+
+public class Submarine {
+    public int getDepth() {
+        return 0;
+    }
+}
