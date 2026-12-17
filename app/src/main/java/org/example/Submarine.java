@@ -48,6 +48,6 @@ public class Submarine {
             }
         }
 
-        return "Ahoy Captain";
+        return "Ahoy Captain your final position is " + String.valueOf(this.depth * this.horizontalPosition);
     }
 }
