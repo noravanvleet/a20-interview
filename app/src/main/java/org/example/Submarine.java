@@ -35,9 +35,17 @@ public class Submarine {
         if (instructions.isEmpty())
             return "No instructions provided";
 
-        List<Integer> moveUnits = instructions.stream().map(instruction -> Integer.parseInt(instruction.split(" ")[1])).toList();
+        for (String instruction: instructions) {
+            String direction = instruction.split(" ")[0];
+            int units = Integer.parseInt(instruction.split(" ")[1]);
 
-        forward(moveUnits.get(0));
+            if(direction.equals("forward")) {
+                forward(units);
+            } else if(direction.equals("up")) {
+                up(units);
+            }
+        }
+
         return "Ahoy Captain";
     }
 }
