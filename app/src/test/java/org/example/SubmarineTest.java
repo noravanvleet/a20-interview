@@ -131,4 +131,18 @@ public class SubmarineTest {
         submarine.controlPanel("src/test/resources/testInstructions.txt");
         assertEquals(1, submarine.getHorizontalPosition());
     }
+
+    @Test
+    public void controlPanel_givenFileWithForwardInstruction_increasesHorizontalPositionTwoUnits() throws IOException {
+        Submarine submarine = new Submarine();
+        submarine.controlPanel("src/test/resources/testForwardTwoInstruction.txt");
+        assertEquals(2, submarine.getHorizontalPosition());
+    }
+    
+    @Test
+    public void controlPanel_givenFileWithNegativeForwardInstruction_decreasesHorizontalPositionTwoUnits() throws IOException {
+        Submarine submarine = new Submarine();
+        submarine.controlPanel("src/test/resources/testForwardNegativeTwoInstruction.txt");
+        assertEquals(-2, submarine.getHorizontalPosition());
+    }
 }
