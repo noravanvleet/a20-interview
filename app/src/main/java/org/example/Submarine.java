@@ -31,9 +31,13 @@ public class Submarine {
     public String controlPanel(String instructionsFilePath) throws IOException {
         Path path = Path.of(instructionsFilePath);
         List<String> instructions = Files.readAllLines(path);
+        
         if (instructions.isEmpty())
             return "No instructions provided";
-        forward(1);
+
+        List<Integer> moveUnits = instructions.stream().map(instruction -> Integer.parseInt(instruction.split(" ")[1])).toList();
+
+        forward(moveUnits.get(0));
         return "Ahoy Captain";
     }
 }
