@@ -152,4 +152,11 @@ public class SubmarineTest {
         submarine.controlPanel("src/test/resources/testUpNegativeTwoInstruction.txt");
         assertEquals(2, submarine.getDepth());
     }
+    
+    @Test
+    public void controlPanel_givenFileWithDownInstruction_increaseDepthTwoUnits() throws IOException {
+        Submarine submarine = new Submarine();
+        submarine.controlPanel("src/test/resources/testDownTwoInstruction.txt");
+        assertEquals(2, submarine.getDepth());
+    }
 }

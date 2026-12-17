@@ -43,6 +43,8 @@ public class Submarine {
                 forward(units);
             } else if(direction.equals("up")) {
                 up(units);
+            } else if (direction.equals("down")) {
+                down(units);
             }
         }
 
