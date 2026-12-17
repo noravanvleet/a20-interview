@@ -159,4 +159,28 @@ public class SubmarineTest {
         submarine.controlPanel("src/test/resources/testDownTwoInstruction.txt");
         assertEquals(2, submarine.getDepth());
     }
+
+    @Test
+    public void controlPanel_givenMultipleInputs_returnsSucessMessage() throws IOException {
+        Submarine submarine = new Submarine();
+        String result = submarine.controlPanel("src/test/resources/multipleInputs.txt");
+        
+        assertEquals("Ahoy Captain", result);
+    }
+
+    @Test
+    public void controlPanel_givenMultipleInputs_calculatesHorizontalPosition() throws IOException {
+        Submarine submarine = new Submarine();
+        submarine.controlPanel("src/test/resources/multipleInputs.txt");
+        
+        assertEquals(15, submarine.getHorizontalPosition());
+    }
+
+    @Test
+    public void controlPanel_givenMultipleInputs_calculatesDepth() throws IOException {
+        Submarine submarine = new Submarine();
+        submarine.controlPanel("src/test/resources/multipleInputs.txt");
+        
+        assertEquals(10, submarine.getDepth());
+    }
 }
