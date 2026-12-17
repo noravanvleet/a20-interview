@@ -3,12 +3,15 @@
  */
 package org.example;
 
+import java.io.IOException;
+
 public class App {
-    public String getGreeting() {
-        return "Hello World!";
+    public String getGreeting() throws IOException {
+        Submarine submarine = new Submarine();
+        return submarine.controlPanel("src/main/resources/input.txt");
     }
 
-    public static void main(String[] args) {
+    public static void main(String[] args) throws IOException {
         System.out.println(new App().getGreeting());
     }
 }

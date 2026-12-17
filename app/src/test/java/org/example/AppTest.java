@@ -6,9 +6,18 @@ package org.example;
 import org.junit.Test;
 import static org.junit.Assert.*;
 
+import java.io.IOException;
+
 public class AppTest {
-    @Test public void appHasAGreeting() {
-        App classUnderTest = new App();
-        assertNotNull("app should have a greeting", classUnderTest.getGreeting());
+    @Test
+    public void appHasAGreeting() throws IOException {
+        App pilot = new App();
+        assertNotNull("app should have a greeting", pilot.getGreeting());
+    }
+
+    @Test
+    public void app_returnsFinalPositionOfSubmarineInGreeting() throws IOException {
+        App pilot = new App();
+        assertEquals("Ahoy Captain your final position is 264", pilot.getGreeting());
     }
 }
