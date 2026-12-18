@@ -7,9 +7,9 @@ import java.io.IOException;
 
 public class SubmarineTest {
     @Test
-    public void getDepth_equalsZero() {
+    public void getAim_equalsZero() {
         Submarine submarine = new Submarine();
-        assertEquals(0, submarine.getDepth());
+        assertEquals(0, submarine.getAim());
     }
 
     @Test
@@ -47,52 +47,52 @@ public class SubmarineTest {
     }
 
     @Test
-    public void up_decreasesDepthByOneUnit() {
+    public void up_decreasesAimByOneUnit() {
         Submarine submarine = new Submarine();
         submarine.up(1);
-        assertEquals(-1, submarine.getDepth());
+        assertEquals(-1, submarine.getAim());
     }
 
     @Test
-    public void up_givenThreeUnits_decreasesDepthByThreeUnits() {
+    public void up_givenThreeUnits_decreasesAimByThreeUnits() {
         Submarine submarine = new Submarine();
         submarine.up(3);
-        assertEquals(-3, submarine.getDepth());
+        assertEquals(-3, submarine.getAim());
     }
 
     @Test
-    public void up_givenNegativeUnits_increasesDepth() {
+    public void up_givenNegativeUnits_increasesAim() {
         Submarine submarine = new Submarine();
         submarine.up(-1);
-        assertEquals(1, submarine.getDepth());
+        assertEquals(1, submarine.getAim());
     }
     
     @Test
-    public void up_givenNoUnits_doesNotChangeDepth() {
+    public void up_givenNoUnits_doesNotChangeAim() {
         Submarine submarine = new Submarine();
         submarine.up(0);
-        assertEquals(0, submarine.getDepth());
+        assertEquals(0, submarine.getAim());
     }
 
     @Test
-    public void down_givenNoUnits_doesNotChangeDepth() {
+    public void down_givenNoUnits_doesNotChangeAim() {
         Submarine submarine = new Submarine();
         submarine.down(0);
-        assertEquals(0, submarine.getDepth());
+        assertEquals(0, submarine.getAim());
     }
 
     @Test
-    public void down_givenOneUnit_increasesDepthByOneUnit() {
+    public void down_givenOneUnit_increasesAimByOneUnit() {
         Submarine submarine = new Submarine();
         submarine.down(1);
-        assertEquals(1, submarine.getDepth());
+        assertEquals(1, submarine.getAim());
     }
 
     @Test
-    public void down_givenNegativeUnits_decreasesDepth() {
+    public void down_givenNegativeUnits_decreasesAim() {
         Submarine submarine = new Submarine();
         submarine.down(-1);
-        assertEquals(-1, submarine.getDepth());
+        assertEquals(-1, submarine.getAim());
     }
 
     @Test
@@ -118,7 +118,7 @@ public class SubmarineTest {
     }
     
     @Test
-    public void controlPanel_givenFileWithOneInstruction_returnsSucessMessageWithDepthTimesHorizontalPosition() throws IOException {
+    public void controlPanel_givenFileWithOneInstruction_returnsSucessMessageWithAimTimesHorizontalPosition() throws IOException {
         Submarine submarine = new Submarine();
 
         assertEquals("Ahoy Captain your final position is 0", 
@@ -147,21 +147,21 @@ public class SubmarineTest {
     }
 
     @Test
-    public void controlPanel_givenFileWithNegativeUpInstruction_increaseDepthTwoUnits() throws IOException {
+    public void controlPanel_givenFileWithNegativeUpInstruction_increaseAimTwoUnits() throws IOException {
         Submarine submarine = new Submarine();
         submarine.controlPanel("src/test/resources/testUpNegativeTwoInstruction.txt");
-        assertEquals(2, submarine.getDepth());
+        assertEquals(2, submarine.getAim());
     }
     
     @Test
-    public void controlPanel_givenFileWithDownInstruction_increaseDepthTwoUnits() throws IOException {
+    public void controlPanel_givenFileWithDownInstruction_increaseAimTwoUnits() throws IOException {
         Submarine submarine = new Submarine();
         submarine.controlPanel("src/test/resources/testDownTwoInstruction.txt");
-        assertEquals(2, submarine.getDepth());
+        assertEquals(2, submarine.getAim());
     }
 
     @Test
-    public void controlPanel_givenMultipleInputs_returnsDepthTimesHorizontalPosition() throws IOException {
+    public void controlPanel_givenMultipleInputs_returnsAimTimesHorizontalPosition() throws IOException {
         Submarine submarine = new Submarine();
         String result = submarine.controlPanel("src/test/resources/multipleInputs.txt");
         
@@ -177,19 +177,19 @@ public class SubmarineTest {
     }
 
     @Test
-    public void controlPanel_givenMultipleInputs_calculatesDepth() throws IOException {
+    public void controlPanel_givenMultipleInputs_calculatesAim() throws IOException {
         Submarine submarine = new Submarine();
         submarine.controlPanel("src/test/resources/multipleInputs.txt");
         
-        assertEquals(10, submarine.getDepth());
+        assertEquals(10, submarine.getAim());
     }
 
     @Test
-    public void controlPanel_givenFaultyInputs_doesNotChangeDepth() throws IOException {
+    public void controlPanel_givenFaultyInputs_doesNotChangeAim() throws IOException {
         Submarine submarine = new Submarine();
         submarine.controlPanel("src/test/resources/faultyInputs.txt");
         
-        assertEquals(0, submarine.getDepth());
+        assertEquals(0, submarine.getAim());
     }
 
     @Test

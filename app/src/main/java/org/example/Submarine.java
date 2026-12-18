@@ -7,10 +7,10 @@ import java.util.List;
 
 public class Submarine {
     private int horizontalPosition = 0;
-    private int depth = 0;
+    private int aim = 0;
 
-    public int getDepth() {
-        return depth;
+    public int getAim() {
+        return aim;
     }
 
     public int getHorizontalPosition() {
@@ -21,11 +21,11 @@ public class Submarine {
         horizontalPosition += units;
     }
     public void up(int units) {
-        depth -= units;
+        aim -= units;
     }
 
     public void down(int units) {
-        depth += units;
+        aim += units;
     }
 
     public String controlPanel(String instructionsFilePath) throws IOException {
@@ -48,6 +48,6 @@ public class Submarine {
             }
         }
 
-        return "Ahoy Captain your final position is " + String.valueOf(this.depth * this.horizontalPosition);
+        return "Ahoy Captain your final position is " + String.valueOf(this.aim * this.horizontalPosition);
     }
 }
