@@ -28,7 +28,7 @@ public class Submarine {
 
     public void forward(int units) {
         horizontalPosition += units;
-        this.depth = units * this.aim;
+        this.depth += units * this.aim;
     }
 
     public void up(int units) {
