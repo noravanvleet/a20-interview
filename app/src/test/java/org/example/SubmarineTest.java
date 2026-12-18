@@ -159,13 +159,13 @@ public class SubmarineTest {
         submarine.controlPanel("src/test/resources/testDownTwoInstruction.txt");
         assertEquals(2, submarine.getAim());
     }
-
+    
     @Test
-    public void controlPanel_givenMultipleInputs_returnsAimTimesHorizontalPosition() throws IOException {
+    public void controlPanel_givenMultipleInputs_returnsDepthTimesHorizontalPosition() throws IOException {
         Submarine submarine = new Submarine();
         String result = submarine.controlPanel("src/test/resources/multipleInputs.txt");
         
-        assertEquals("Ahoy Captain your final position is 150", result);
+        assertEquals("Ahoy Captain your final position is 900", result);
     }
 
     @Test

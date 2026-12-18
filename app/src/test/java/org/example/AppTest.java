@@ -18,6 +18,6 @@ public class AppTest {
     @Test
     public void app_returnsFinalPositionOfSubmarineInGreeting() throws IOException {
         App pilot = new App();
-        assertEquals("Ahoy Captain your final position is 264", pilot.getGreeting());
+        assertEquals("Ahoy Captain your final position is 352", pilot.getGreeting());
     }
 }
