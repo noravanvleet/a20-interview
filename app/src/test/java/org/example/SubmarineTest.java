@@ -220,4 +220,20 @@ public class SubmarineTest {
         assertEquals(1, submarine.getDepth());
     }
 
+    @Test
+    public void forward_givenUnitOfThreeAndSubmarineHasAimTwo_increasesDepthByAimTimesUnits() {
+        Submarine submarine = new Submarine();
+        submarine.setAim(2);
+        submarine.forward(3);
+        assertEquals(6, submarine.getDepth());
+    }
+
+    @Test
+    public void forward_whenAimIsZero_setsDepthToZero() {
+        Submarine submarine = new Submarine();
+        submarine.setAim(0);
+        submarine.forward(3);
+        assertEquals(0, submarine.getDepth());
+    }
+
 }
