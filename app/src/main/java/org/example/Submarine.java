@@ -35,12 +35,6 @@ public class Submarine {
         if (instructions.isEmpty())
             return "No instructions provided";
 
-        processIntructions(instructions);
-
-        return "Ahoy Captain your final position is " + String.valueOf(this.depth * this.horizontalPosition);
-    }
-
-    private void processIntructions(List<String> instructions) {
         for (String instruction: instructions) {
             String direction = instruction.split(" ")[0];
             int units = Integer.parseInt(instruction.split(" ")[1]);
@@ -53,5 +47,7 @@ public class Submarine {
                 down(units);
             }
         }
+
+        return "Ahoy Captain your final position is " + String.valueOf(this.depth * this.horizontalPosition);
     }
 }
