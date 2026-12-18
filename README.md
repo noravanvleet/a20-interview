@@ -8,7 +8,9 @@ Sail Away!
 
 Step 1:
 Install Java 21
+
 [brew install openjdk@21](https://formulae.brew.sh/formula/openjdk@21)
+
 https://www.geeksforgeeks.org/linux-unix/download-install-java-windows-linux-macos/
 
 Step 2: Install Gradle
