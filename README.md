@@ -32,6 +32,6 @@ Test this kata:
 ./gradlew test
 ```
 
-PS Answer to Part 1 is 264. Instructions located kata-materials/submarine_kata_part1.md and answer is written at the bottom.
+PS Answer to Part 1 is 264. Instructions located kata-materials/submarine_kata_part1.md and answer is written at the bottom.  If you want to check out the solution before the implementation of part two run git checkout b0d5ca9f8f122a1350164d6913ce2732635d77e0.
 
 PPS Answer to Part 2 is 352. Instructions located kata-materials/submarine_kata_part1.md and answer is written at the bottom.
