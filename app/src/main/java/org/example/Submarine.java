@@ -8,6 +8,7 @@ import java.util.List;
 public class Submarine {
     private int horizontalPosition = 0;
     private int aim = 0;
+    private int depth = 0;
 
     public int getAim() {
         return aim;
@@ -15,6 +16,10 @@ public class Submarine {
 
     public int getHorizontalPosition() {
         return horizontalPosition;
+    }
+
+    public int getDepth() {
+        return depth;
     }
 
     public void forward(int units) {

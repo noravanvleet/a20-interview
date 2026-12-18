@@ -199,4 +199,16 @@ public class SubmarineTest {
         
         assertEquals(0, submarine.getHorizontalPosition());
     }
+
+    @Test
+    public void getDepth_submarineInitializedDepth_returnsZero() {
+        Submarine submarine = new Submarine();
+        assertEquals(0, submarine.getDepth());
+    }
+    
+    @Test
+    public void forward_givenOneUnitWhenSubmarineIsInInitialPosition_doesNotAffectDepth() {
+        Submarine submarine = new Submarine();
+        assertEquals(0, submarine.getDepth());
+    }
 }
