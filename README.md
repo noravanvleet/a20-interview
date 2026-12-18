@@ -29,3 +29,7 @@ Test this kata:
 ```console
 ./gradlew test
 ```
+
+PS Answer to Part 1 is 264. Instructions located kata-materials/submarine_kata_part1.md and answer is written at the bottom.
+
+PPS Answer to Part 2 is 352. Instructions located kata-materials/submarine_kata_part1.md and answer is written at the bottom.
