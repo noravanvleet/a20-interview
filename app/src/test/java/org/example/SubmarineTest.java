@@ -205,10 +205,19 @@ public class SubmarineTest {
         Submarine submarine = new Submarine();
         assertEquals(0, submarine.getDepth());
     }
-    
+
     @Test
-    public void forward_givenOneUnitWhenSubmarineIsInInitialPosition_doesNotAffectDepth() {
+    public void forward_whenAimIsZero_increasesdoesNotAffectDepth() {
         Submarine submarine = new Submarine();
         assertEquals(0, submarine.getDepth());
     }
+
+    @Test
+    public void forward_givenUnitOfOneAndSubmarineHasAimOne_increasesDepthByOne() {
+        Submarine submarine = new Submarine();
+        submarine.setAim(1);
+        submarine.forward(1);
+        assertEquals(1, submarine.getDepth());
+    }
+
 }

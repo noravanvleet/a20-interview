@@ -13,6 +13,10 @@ public class Submarine {
     public int getAim() {
         return aim;
     }
+    
+    public void setAim(int aim) {
+        this.aim = aim;
+    }
 
     public int getHorizontalPosition() {
         return horizontalPosition;
@@ -24,7 +28,9 @@ public class Submarine {
 
     public void forward(int units) {
         horizontalPosition += units;
+        this.depth = 1;
     }
+
     public void up(int units) {
         aim -= units;
     }
