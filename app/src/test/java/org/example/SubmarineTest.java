@@ -183,4 +183,20 @@ public class SubmarineTest {
         
         assertEquals(10, submarine.getDepth());
     }
+
+    @Test
+    public void controlPanel_givenFaultyInputs_doesNotChangeDepth() throws IOException {
+        Submarine submarine = new Submarine();
+        submarine.controlPanel("src/test/resources/faultyInputs.txt");
+        
+        assertEquals(0, submarine.getDepth());
+    }
+
+    @Test
+    public void controlPanel_givenFaultyInputs_doesNotChangeHorizontalPosition() throws IOException {
+        Submarine submarine = new Submarine();
+        submarine.controlPanel("src/test/resources/faultyInputs.txt");
+        
+        assertEquals(0, submarine.getHorizontalPosition());
+    }
 }
